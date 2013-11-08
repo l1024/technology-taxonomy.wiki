@@ -5,7 +5,7 @@
 
 ### plain storage
 * [parquet](http://parquet.io)
-* orc
+* [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
 ### db storage
 * cassandra
