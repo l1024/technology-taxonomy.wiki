@@ -1,10 +1,9 @@
-
 ### unclassified
 * deremel
-* elki
+* [elki](http://elki.dbs.ifi.lmu.de)
 
 ### plain storage
-* parquet
+* [parquet](http://parquet.io)
 * orc
 
 ### db storage
@@ -19,7 +18,7 @@
 ### realtime query
 * shark
 * blinkdb
-* presto
+* [presto](http://presto.io)
 
 ### data-mining
 * mahout
