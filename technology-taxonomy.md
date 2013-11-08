@@ -32,5 +32,6 @@
 
 ###data-mining
 * [Maximum Entropy Modeling](http://homepages.inf.ed.ac.uk/lzhang10/maxent.html)
+
 #### graph-clustering
 * spectral coclustering bipartite graphs
