@@ -1,6 +1,7 @@
 ### unclassified
 * deremel
 * [elki](http://elki.dbs.ifi.lmu.de)
+* [samza](http://samza.incubator.apache.org)
 
 ### plain storage
 * [parquet](http://parquet.io)
