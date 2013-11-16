@@ -1,5 +1,5 @@
 ### unclassified
-* deremel
+* [deremel](http://research.google.com/pubs/pub36632.html)
 * [elki](http://elki.dbs.ifi.lmu.de)
 * [samza](http://samza.incubator.apache.org)
 
