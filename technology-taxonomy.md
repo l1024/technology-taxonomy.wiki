@@ -11,14 +11,14 @@
 * cassandra
 * hbase
 
-### processing
+### distributed processing
 * hadoop
-* spark
-* storm
-
+* [spark](http://spark.incubator.apache.org)
+* [storm](http://storm-project.net)
+* [akka](http://akka.io)
 ### realtime query
 * shark
-* blinkdb
+* [blinkdb](http://blinkdb.org)
 * [presto](http://presto.io)
 
 ### data-mining
