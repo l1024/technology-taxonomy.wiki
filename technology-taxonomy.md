@@ -21,6 +21,7 @@
 * shark
 * [blinkdb](http://blinkdb.org)
 * [presto](http://presto.io)
+* [drill](http://incubator.apache.org/drill)
 
 ### data-mining
 * mahout
