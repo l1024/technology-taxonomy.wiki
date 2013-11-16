@@ -1,0 +1,1 @@
+http://visualwebsiteoptimizer.com/split-testing-blog/multi-armed-bandit-algorithm/
