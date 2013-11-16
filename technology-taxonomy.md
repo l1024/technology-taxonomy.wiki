@@ -16,6 +16,7 @@
 * [spark](http://spark.incubator.apache.org)
 * [storm](http://storm-project.net)
 * [akka](http://akka.io)
+
 ### realtime query
 * shark
 * [blinkdb](http://blinkdb.org)
@@ -33,6 +34,7 @@
 
 ###data-mining
 * [Maximum Entropy Modeling](http://homepages.inf.ed.ac.uk/lzhang10/maxent.html)
+* [Multi Armed Bandit](http://en.wikipedia.org/wiki/Multi-armed_bandit)
 
 #### graph-clustering
 * spectral coclustering bipartite graphs
