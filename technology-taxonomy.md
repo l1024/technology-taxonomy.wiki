@@ -34,6 +34,7 @@
 * play-framework
 
 ###data-mining
+* [mlbase](http://mlbase.org)
 * [Maximum Entropy Modeling](http://homepages.inf.ed.ac.uk/lzhang10/maxent.html)
 * [Multi Armed Bandit](https://github.com/l1024/technology-taxonomy/wiki/Multi-Armed-Bandit)
 
