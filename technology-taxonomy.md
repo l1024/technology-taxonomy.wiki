@@ -32,7 +32,7 @@
 * [graphx](https://github.com/amplab/graphx)
 
 ### visualization
-* d3.js
+* [d3.js](http://d3js.org)
 
 ### web-service
 * play-framework
