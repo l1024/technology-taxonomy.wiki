@@ -28,6 +28,9 @@
 * mahout
 * weku
 
+### graph-processing
+* [graphx](https://github.com/amplab/graphx)
+
 ### visualization
 * d3.js
 
