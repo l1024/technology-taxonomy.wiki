@@ -25,7 +25,7 @@
 
 ### data-mining
 * [mlbase](http://mlbase.org)
-* mahout
+* [mahout](http://mahout.apache.org)
 * weku
 
 ### graph-processing
