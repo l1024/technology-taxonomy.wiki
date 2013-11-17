@@ -7,7 +7,7 @@
 * [parquet](http://parquet.io)
 * [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
-### db storage
+### nosql storage
 * cassandra
 * hbase
 
