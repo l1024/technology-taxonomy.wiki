@@ -18,7 +18,7 @@
 * [akka](http://akka.io)
 
 ### realtime query
-* shark
+* [shark](https://github.com/amplab/shark/wiki)
 * [blinkdb](http://blinkdb.org)
 * [presto](http://presto.io)
 * [drill](http://incubator.apache.org/drill)
