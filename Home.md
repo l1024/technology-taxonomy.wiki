@@ -39,7 +39,7 @@
 * [play-framework](http://www.playframework.com)
 
 ###algorithms
-* [log-likelihood ratio](https://github.com/l1024/technology-taxonomy/wiki/Log-Likelihood-Ratio)
+* [Log Likelihood Ratio](https://github.com/l1024/technology-taxonomy/wiki/Log-Likelihood-Ratio)
 * [Maximum Entropy Modeling](http://homepages.inf.ed.ac.uk/lzhang10/maxent.html)
 * [Multi Armed Bandit](https://github.com/l1024/technology-taxonomy/wiki/Multi-Armed-Bandit)
 
