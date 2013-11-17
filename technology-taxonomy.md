@@ -35,7 +35,7 @@
 * [d3.js](http://d3js.org)
 
 ### web-service
-* play-framework
+* [play-framework](http://www.playframework.com)
 
 ###algorithms
 * [Maximum Entropy Modeling](http://homepages.inf.ed.ac.uk/lzhang10/maxent.html)
