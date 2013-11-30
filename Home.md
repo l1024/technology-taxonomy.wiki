@@ -39,6 +39,7 @@
 * [play-framework](http://www.playframework.com)
 * [spray](http://spray.io)
 * [finagle](https://github.com/twitter/finagle)
+* [netty](http://netty.io)
 
 ###algorithms
 * [Log Likelihood Ratio](https://github.com/l1024/technology-taxonomy/wiki/Log-Likelihood-Ratio)
