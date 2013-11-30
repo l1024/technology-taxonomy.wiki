@@ -37,6 +37,7 @@
 
 ### web-service
 * [play-framework](http://www.playframework.com)
+* [spray](http://spray.io)
 
 ###algorithms
 * [Log Likelihood Ratio](https://github.com/l1024/technology-taxonomy/wiki/Log-Likelihood-Ratio)
