@@ -65,16 +65,16 @@
 * [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
 
 ### graph-processing
-* [graphx](https://github.com/amplab/graphx)
+* [GraphX](https://github.com/amplab/graphx)
 
 ### visualization
-* [d3.js](http://d3js.org)
+* [D3.js](http://d3js.org)
 
 ### web-service
 * [play-framework](http://www.playframework.com)
 * [spray](http://spray.io)
-* [finagle](https://github.com/twitter/finagle)
-* [netty](http://netty.io)
+* [Finagle](https://github.com/twitter/finagle)
+* [Netty](http://netty.io)
 
 ###algorithms
 * [Log Likelihood Ratio](https://github.com/l1024/technology-taxonomy/wiki/Log-Likelihood-Ratio)
