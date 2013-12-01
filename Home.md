@@ -22,20 +22,20 @@
 * [splunkstorm](https://www.splunkstorm.com)
 
 ### cluster managment
-* [mesos](http://mesos.apache.org)
-* [yarn](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
+* [Mesos](http://mesos.apache.org)
+* [YARN](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
 ### columnar file formats
-* [parquet](http://parquet.io)
-* [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
+* [Parquet](http://parquet.io)
+* [ORC](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
 ### distributed files systems
-* [hdfs](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
+* [HDFS](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
 * [GlusterFS](http://www.gluster.org)
 
 ### nosql storage
-* [cassandra](http://cassandra.apache.org)
-* [hbase](http://hbase.apache.org)
+* [Cassandra](http://cassandra.apache.org)
+* [HBase](http://hbase.apache.org)
 
 ### metrics databases
 * [Graphite](http://graphite.wikidot.com)
@@ -43,26 +43,26 @@
 * [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 
 ### distributed processing
-* [hadoop](http://hadoop.apache.org/docs/current/index.html)
-* [spark](http://spark.incubator.apache.org)
-* [storm](http://storm-project.net)
+* [Hadoop](http://hadoop.apache.org/docs/current/index.html)
+* [Spark](http://spark.incubator.apache.org)
+* [Storm](http://storm-project.net)
 * [akka](http://akka.io)
 
 ### serialization
-* [thrift](http://thrift.apache.org)
-* [avro](http://avro.apache.org)
+* [Thrift](http://thrift.apache.org)
+* [Avro](http://avro.apache.org)
 * [kryo](https://code.google.com/p/kryo/)
 
 ### realtime query
-* [shark](https://github.com/amplab/shark/wiki)
+* [Shark](https://github.com/amplab/shark/wiki)
 * [BlinkdDB](http://blinkdb.org)
-* [presto](http://presto.io)
-* [drill](http://incubator.apache.org/drill)
+* [presto](http://prestodb.io)
+* [Drill](http://incubator.apache.org/drill)
 
 ### data-mining
-* [mlbase](http://mlbase.org)
-* [mahout](http://mahout.apache.org)
-* [weka](http://www.cs.waikato.ac.nz/ml/weka/)
+* [MLbase](http://mlbase.org)
+* [Mahout](http://mahout.apache.org)
+* [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
 
 ### graph-processing
 * [graphx](https://github.com/amplab/graphx)
