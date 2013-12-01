@@ -4,6 +4,14 @@
 * [elki](http://elki.dbs.ifi.lmu.de)
 * [samza](http://samza.incubator.apache.org)
 * graph modularity
+* support vector machines
+* kernel machines
+* neural network
+* decision tree
+* random forest
+* perceptron
+* bayesian network
+* logistic regression
 
 ### plain storage
 * hdfs
