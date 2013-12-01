@@ -38,9 +38,9 @@
 * [hbase](http://hbase.apache.org)
 
 ### metrics databases
-* [graphite](http://graphite.wikidot.com)
+* [Graphite](http://graphite.wikidot.com)
 * [OpenTSDB](http://opentsdb.net)
-* [rrdtool](http://oss.oetiker.ch/rrdtool/index.en.html)
+* [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 
 ### distributed processing
 * [hadoop](http://hadoop.apache.org/docs/current/index.html)
