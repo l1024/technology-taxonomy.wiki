@@ -17,7 +17,7 @@
 * [mesos](http://mesos.apache.org)
 * [yarn](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
-# columnar file formats
+### columnar file formats
 * [parquet](http://parquet.io)
 * [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
