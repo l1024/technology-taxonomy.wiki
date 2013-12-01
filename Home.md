@@ -12,6 +12,9 @@
 * perceptron
 * bayesian network
 * logistic regression
+* ganglia
+* splunk
+* statsd
 
 ### cluster managment
 * [mesos](http://mesos.apache.org)
@@ -27,6 +30,11 @@
 ### nosql storage
 * [cassandra](http://cassandra.apache.org)
 * [hbase](http://hbase.apache.org)
+
+### metrics databases
+* [graphite](http://graphite.wikidot.com)
+* [OpenTSDB](http://opentsdb.net)
+* rrdtool
 
 ### distributed processing
 * [hadoop](http://hadoop.apache.org/docs/current/index.html)
