@@ -5,6 +5,7 @@
 * [samza](http://samza.incubator.apache.org)
 
 ### plain storage
+* hdfs
 * [parquet](http://parquet.io)
 * [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
@@ -17,6 +18,11 @@
 * [spark](http://spark.incubator.apache.org)
 * [storm](http://storm-project.net)
 * [akka](http://akka.io)
+
+### serialization
+* thrift
+* avro
+* kryo
 
 ### realtime query
 * [shark](https://github.com/amplab/shark/wiki)
