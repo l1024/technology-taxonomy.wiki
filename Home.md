@@ -14,6 +14,7 @@
 * logistic regression
 * ganglia
 * splunk
+* logstash
 * statsd
 
 ### cluster managment
