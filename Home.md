@@ -46,7 +46,7 @@
 ### data-mining
 * [mlbase](http://mlbase.org)
 * [mahout](http://mahout.apache.org)
-* weku
+* [weka](http://www.cs.waikato.ac.nz/ml/weka/)
 
 ### graph-processing
 * [graphx](https://github.com/amplab/graphx)
