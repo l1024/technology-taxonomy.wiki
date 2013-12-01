@@ -31,7 +31,7 @@
 
 ### distributed files systems
 * [hdfs](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
-* [glusterfs](http://www.gluster.org)
+* [GlusterFS](http://www.gluster.org)
 
 ### nosql storage
 * [cassandra](http://cassandra.apache.org)
