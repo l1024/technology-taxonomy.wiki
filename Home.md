@@ -17,10 +17,12 @@
 * [mesos](http://mesos.apache.org)
 * [yarn](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
-### plain storage
-* [hdfs](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
+# columnar file formats
 * [parquet](http://parquet.io)
 * [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
+
+### distributed files systems
+* [hdfs](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
 
 ### nosql storage
 * [cassandra](http://cassandra.apache.org)
