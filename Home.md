@@ -55,7 +55,7 @@
 
 ### realtime query
 * [shark](https://github.com/amplab/shark/wiki)
-* [blinkdb](http://blinkdb.org)
+* [BlinkdDB](http://blinkdb.org)
 * [presto](http://presto.io)
 * [drill](http://incubator.apache.org/drill)
 
