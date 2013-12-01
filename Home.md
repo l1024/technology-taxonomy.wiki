@@ -29,9 +29,9 @@
 * [akka](http://akka.io)
 
 ### serialization
-* thrift
-* avro
-* kryo
+* [thrift](http://thrift.apache.org)
+* [avro](http://avro.apache.org)
+* [kryo](https://code.google.com/p/kryo/)
 
 ### realtime query
 * [shark](https://github.com/amplab/shark/wiki)
