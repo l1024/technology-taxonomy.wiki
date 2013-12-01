@@ -16,6 +16,10 @@
 * splunk
 * logstash
 * statsd
+* [elasticsearch](http://www.elasticsearch.org)
+* kibana
+* graylog2
+* [splunkstorm](https://www.splunkstorm.com)
 
 ### cluster managment
 * [mesos](http://mesos.apache.org)
