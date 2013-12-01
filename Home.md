@@ -25,6 +25,13 @@
 * [Mesos](http://mesos.apache.org)
 * [YARN](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
 
+### process control systems
+* [Supervisor](http://supervisord.org)
+* [Monit](http://mmonit.com/monit/)
+* systemd
+* circus
+
+* [upstart](http://upstart.ubuntu.com)
 ### columnar file formats
 * [Parquet](http://parquet.io)
 * [ORC](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
