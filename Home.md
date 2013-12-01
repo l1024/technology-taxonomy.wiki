@@ -13,17 +13,21 @@
 * bayesian network
 * logistic regression
 
+### cluster managment
+* [mesos](http://mesos.apache.org)
+* [yarn](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
+
 ### plain storage
-* hdfs
+* [hdfs](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html)
 * [parquet](http://parquet.io)
 * [orc](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
 
 ### nosql storage
-* cassandra
-* hbase
+* [cassandra](http://cassandra.apache.org)
+* [hbase](http://hbase.apache.org)
 
 ### distributed processing
-* hadoop
+* [hadoop](http://hadoop.apache.org/docs/current/index.html)
 * [spark](http://spark.incubator.apache.org)
 * [storm](http://storm-project.net)
 * [akka](http://akka.io)
