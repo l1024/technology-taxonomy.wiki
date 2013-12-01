@@ -30,8 +30,8 @@
 * [Monit](http://mmonit.com/monit/)
 * systemd
 * circus
-
 * [upstart](http://upstart.ubuntu.com)
+
 ### columnar file formats
 * [Parquet](http://parquet.io)
 * [ORC](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
