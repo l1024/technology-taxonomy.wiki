@@ -39,7 +39,7 @@
 ### metrics databases
 * [graphite](http://graphite.wikidot.com)
 * [OpenTSDB](http://opentsdb.net)
-* rrdtool
+* [rrdtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 
 ### distributed processing
 * [hadoop](http://hadoop.apache.org/docs/current/index.html)
