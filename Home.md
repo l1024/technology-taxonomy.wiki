@@ -20,7 +20,7 @@
 * kibana
 * graylog2
 * [splunkstorm](https://www.splunkstorm.com)
-* [sring boot](https://github.com/spring-projects/spring-boot)
+* [spring boot](https://github.com/spring-projects/spring-boot)
 * [dropwizard](http://dropwizard.codahale.com)
 
 ### cluster managment
