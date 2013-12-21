@@ -22,6 +22,7 @@
 * [splunkstorm](https://www.splunkstorm.com)
 * [spring boot](https://github.com/spring-projects/spring-boot)
 * [dropwizard](http://dropwizard.codahale.com)
+* [jmxtrans](https://github.com/jmxtrans)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
