@@ -24,6 +24,7 @@
 * [dropwizard](http://dropwizard.codahale.com)
 * [jmxtrans](https://github.com/jmxtrans)
 * [scikit-learn](http://scikit-learn.org/stable)
+* [orange](http://orange.biolab.si)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
