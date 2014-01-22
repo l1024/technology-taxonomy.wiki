@@ -23,7 +23,7 @@
 * [spring boot](https://github.com/spring-projects/spring-boot)
 * [dropwizard](http://dropwizard.codahale.com)
 * [jmxtrans](https://github.com/jmxtrans)
-* [scikit](http://scikit-learn.org/stable)
+* [scikit-learn](http://scikit-learn.org/stable)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
