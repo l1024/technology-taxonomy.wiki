@@ -25,6 +25,7 @@
 * [jmxtrans](https://github.com/jmxtrans)
 * [scikit-learn](http://scikit-learn.org/stable)
 * [orange](http://orange.biolab.si)
+* [Hazelcast](http://www.hazelcast.com)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
