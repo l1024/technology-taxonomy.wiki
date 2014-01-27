@@ -31,6 +31,7 @@
 * [scalding](https://github.com/twitter/scalding)
 * [scrunch](http://crunch.apache.org/scrunch.html)
 * [scoobi](http://nicta.github.io/scoobi)
+* [scalding Matrix-API](https://github.com/twitter/scalding/wiki/Matrix-API-Reference)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
