@@ -26,6 +26,11 @@
 * [scikit-learn](http://scikit-learn.org/stable)
 * [orange](http://orange.biolab.si)
 * [Hazelcast](http://hazelcast.org)
+* [crunch](https://crunch.apache.org)
+* [cascading](http://www.cascading.org)
+* [scalding](https://github.com/twitter/scalding)
+* [scrunch](http://crunch.apache.org/scrunch.html)
+* [scoobi](http://nicta.github.io/scoobi)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
