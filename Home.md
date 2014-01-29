@@ -32,6 +32,7 @@
 * [scrunch](http://crunch.apache.org/scrunch.html)
 * [scoobi](http://nicta.github.io/scoobi)
 * [scalding Matrix-API](https://github.com/twitter/scalding/wiki/Matrix-API-Reference)
+* [Unfiltered](http://unfiltered.databinder.net/Unfiltered.html)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
