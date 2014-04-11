@@ -33,6 +33,7 @@
 * [scoobi](http://nicta.github.io/scoobi)
 * [scalding Matrix-API](https://github.com/twitter/scalding/wiki/Matrix-API-Reference)
 * [Unfiltered](http://unfiltered.databinder.net/Unfiltered.html)
+* [Hama](http://hama.apache.org)
 
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
