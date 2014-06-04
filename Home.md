@@ -23,7 +23,6 @@
 * [spring boot](https://github.com/spring-projects/spring-boot)
 * [dropwizard](http://dropwizard.codahale.com)
 * [jmxtrans](https://github.com/jmxtrans)
-* [scikit-learn](http://scikit-learn.org/stable)
 * [orange](http://orange.biolab.si)
 * [Hazelcast](http://hazelcast.org)
 * [crunch](https://crunch.apache.org)
@@ -84,6 +83,7 @@
 * [MLbase](http://mlbase.org)
 * [Mahout](http://mahout.apache.org)
 * [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
+* [scikit-learn](http://scikit-learn.org/stable)
 * [pandas](http://pandas.pydata.org)
 
 ### graph-processing
