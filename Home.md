@@ -84,6 +84,7 @@
 * [MLbase](http://mlbase.org)
 * [Mahout](http://mahout.apache.org)
 * [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
+* [pandas](http://pandas.pydata.org)
 
 ### graph-processing
 * [GraphX](https://github.com/amplab/graphx)
