@@ -85,6 +85,7 @@
 * [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
 * [scikit-learn](http://scikit-learn.org/stable)
 * [pandas](http://pandas.pydata.org)
+* [statsmodels](http://statsmodels.sourceforge.net)
 
 ### graph-processing
 * [GraphX](https://github.com/amplab/graphx)
