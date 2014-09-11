@@ -4,7 +4,7 @@
 * [deremel](http://research.google.com/pubs/pub36632.html)
 * [elki](http://elki.dbs.ifi.lmu.de)
 * [samza](http://samza.incubator.apache.org)
-* graph modularity
+* [graph modularity](http://en.wikipedia.org/wiki/Modularity_(networks))
 * support vector machines
 * kernel machines
 * neural network
