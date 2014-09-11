@@ -5,17 +5,17 @@
 * [elki](http://elki.dbs.ifi.lmu.de)
 * [samza](http://samza.incubator.apache.org)
 * [graph modularity](http://en.wikipedia.org/wiki/Modularity_(networks))
-* support vector machines
-* kernel machines
-* neural network
+* [support vector machines](http://en.wikipedia.org/wiki/Support_vector_machine)
+* [kernel machines](http://en.wikipedia.org/wiki/Kernel_method)
+* [neural network](http://en.wikipedia.org/wiki/Artificial_neural_network)
 * decision tree
 * random forest
 * perceptron
 * bayesian network
 * logistic regression
-* ganglia
-* splunk
-* logstash
+* [ganglia](http://ganglia.sourceforge.net)
+* [splunk](http://www.splunk.com)
+* [logstash](http://logstash.net)
 * statsd
 * [elasticsearch](http://www.elasticsearch.org)
 * kibana
