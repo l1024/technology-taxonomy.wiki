@@ -46,6 +46,13 @@
 * circus
 * [upstart](http://upstart.ubuntu.com)
 
+### build systems
+* [pants](http://pantsbuild.github.io/index.html)
+* [sbt](http://www.scala-sbt.org)
+* [maven](http://maven.apache.org)
+* [gradle](http://www.gradle.org)
+* [Leiningen](http://leiningen.org)
+
 ### columnar file formats
 * [Parquet](http://parquet.io)
 * [ORC](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+ORC)
