@@ -1,4 +1,5 @@
 ### unclassified
+* [summingbird](https://github.com/twitter/summingbird)
 * [tachyon](http://tachyon-project.org)
 * [okapi](http://grafos.ml/okapi.html)
 * [algebird](https://github.com/twitter/algebird)
