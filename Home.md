@@ -1,4 +1,6 @@
 ### unclassified
+* [nd4j](http://nd4j.org)
+* [dl4j](http://deeplearning4j.org)
 * [summingbird](https://github.com/twitter/summingbird)
 * [tachyon](http://tachyon-project.org)
 * [okapi](http://grafos.ml/okapi.html)
