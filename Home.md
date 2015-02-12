@@ -1,6 +1,4 @@
 ### unclassified
-* [nd4j](http://nd4j.org)
-* [dl4j](http://deeplearning4j.org)
 * [summingbird](https://github.com/twitter/summingbird)
 * [tachyon](http://tachyon-project.org)
 * [okapi](http://grafos.ml/okapi.html)
@@ -92,6 +90,8 @@
 * [Drill](http://incubator.apache.org/drill)
 
 ### data-mining
+* [nd4j](http://nd4j.org)
+* [dl4j](http://deeplearning4j.org)
 * [MLbase](http://mlbase.org)
 * [Mahout](http://mahout.apache.org)
 * [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
