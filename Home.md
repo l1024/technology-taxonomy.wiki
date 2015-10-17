@@ -37,6 +37,12 @@
 * [Unfiltered](http://unfiltered.databinder.net/Unfiltered.html)
 * [Hama](http://hama.apache.org)
 
+### interactive computing
+* [juptyer](http://jupyter.org)
+* [zeppelin](http://zeppelin-project.org)
+* [beaker](http://beakernotebook.com)
+* [spark-kernel](https://github.com/ibm-et/spark-kernel)
+
 ### cluster managment
 * [Mesos](http://mesos.apache.org)
 * [YARN](http://hadoop.apache.org/docs/current/hadoop-yarn/hadoop-yarn-site/YARN.html)
