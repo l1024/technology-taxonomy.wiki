@@ -95,7 +95,8 @@
 * [presto](http://prestodb.io)
 * [Drill](http://incubator.apache.org/drill)
 
-### data-mining
+### data-mining / machine learning
+* [BID Data](http://bid2.berkeley.edu/bid-data-project/)
 * [nd4j](http://nd4j.org)
 * [dl4j](http://deeplearning4j.org)
 * [MLbase](http://mlbase.org)
