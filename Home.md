@@ -96,6 +96,9 @@
 * [Drill](http://incubator.apache.org/drill)
 
 ### data-mining / machine learning
+* [theano](http://www.deeplearning.net/software/theano)
+* [torch](http://torch.ch)
+* [TensorFlow](http://tensorflow.org)
 * [BID Data](http://bid2.berkeley.edu/bid-data-project/)
 * [nd4j](http://nd4j.org)
 * [dl4j](http://deeplearning4j.org)
